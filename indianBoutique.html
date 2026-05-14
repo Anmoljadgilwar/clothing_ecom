@@ -1,0 +1,1162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOORA — Luxury Indian Fashion</title>
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ICONS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --bg: #f8f4ef;
+        --white: #ffffff;
+        --text: #151515;
+        --muted: #7a726a;
+        --gold: #c6a27c;
+        --soft: #eee3d7;
+        --border: #e7ddd2;
+        --dark: #1e1b18;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        overflow-x: hidden;
+      }
+
+      img {
+        width: 100%;
+        display: block;
+        object-fit: cover;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .container {
+        width: min(1320px, 92%);
+        margin: auto;
+      }
+
+      section {
+        padding: 120px 0;
+      }
+
+      /* =========================
+       NAVBAR
+    ========================= */
+
+      nav {
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 999;
+        backdrop-filter: blur(18px);
+        background: rgba(248, 244, 239, 0.84);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+      }
+
+      .nav-wrapper {
+        height: 88px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 2.5rem;
+        letter-spacing: 3px;
+        font-weight: 700;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 34px;
+        font-size: 0.96rem;
+        color: var(--muted);
+        font-weight: 500;
+      }
+
+      .nav-links a {
+        transition: 0.3s;
+      }
+
+      .nav-links a:hover {
+        color: var(--text);
+      }
+
+      .nav-icons {
+        display: flex;
+        gap: 16px;
+      }
+
+      .icon-btn {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: var(--white);
+        border: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .icon-btn:hover {
+        background: var(--soft);
+        transform: translateY(-2px);
+      }
+
+      /* =========================
+       HERO
+    ========================= */
+
+      .hero {
+        min-height: 100vh;
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 70px;
+        align-items: center;
+        padding-top: 120px;
+      }
+
+      .hero-content small {
+        color: var(--gold);
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        font-weight: 600;
+      }
+
+      .hero-content h1 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 6.8rem;
+        line-height: 0.92;
+        margin: 26px 0;
+        font-weight: 600;
+      }
+
+      .hero-content p {
+        color: var(--muted);
+        line-height: 1.9;
+        max-width: 560px;
+        margin-bottom: 40px;
+        font-size: 1.05rem;
+      }
+
+      .hero-buttons {
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        padding: 17px 34px;
+        border: none;
+        border-radius: 999px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: 0.3s;
+        font-size: 0.95rem;
+      }
+
+      .btn-dark {
+        background: var(--dark);
+        color: white;
+      }
+
+      .btn-dark:hover {
+        transform: translateY(-4px);
+      }
+
+      .btn-light {
+        background: transparent;
+        border: 1px solid var(--border);
+      }
+
+      .btn-light:hover {
+        background: white;
+      }
+
+      .hero-image {
+        position: relative;
+      }
+
+      .hero-image img {
+        height: 900px;
+        border-radius: 38px;
+      }
+
+      .floating-box {
+        position: absolute;
+        bottom: 30px;
+        left: -40px;
+        background: rgba(255, 255, 255, 0.88);
+        backdrop-filter: blur(14px);
+        padding: 24px;
+        border-radius: 24px;
+        width: 260px;
+        box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
+      }
+
+      .floating-box span {
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .floating-box h3 {
+        margin-top: 10px;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.7rem;
+      }
+
+      /* =========================
+       SECTION TITLE
+    ========================= */
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 80px;
+      }
+
+      .section-title small {
+        color: var(--gold);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-weight: 600;
+      }
+
+      .section-title h2 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 4.5rem;
+        margin-top: 14px;
+        font-weight: 600;
+      }
+
+      .section-title p {
+        color: var(--muted);
+        max-width: 720px;
+        margin: auto;
+        margin-top: 18px;
+        line-height: 1.9;
+      }
+
+      /* =========================
+       COLLECTIONS
+    ========================= */
+
+      .collection-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+
+      .collection-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 32px;
+        cursor: pointer;
+      }
+
+      .collection-card img {
+        height: 620px;
+        transition: 0.5s ease;
+      }
+
+      .collection-card:hover img {
+        transform: scale(1.06);
+      }
+
+      .collection-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.65), transparent);
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: 34px;
+        color: white;
+      }
+
+      .collection-overlay h3 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 2rem;
+        margin-bottom: 8px;
+      }
+
+      /* =========================
+       PRODUCTS
+    ========================= */
+
+      .product-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+
+      .product-card {
+        background: white;
+        border-radius: 28px;
+        overflow: hidden;
+        transition: 0.4s ease;
+      }
+
+      .product-card:hover {
+        transform: translateY(-10px);
+      }
+
+      .product-card img {
+        height: 430px;
+      }
+
+      .product-content {
+        padding: 24px;
+      }
+
+      .product-content h3 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.5rem;
+        margin-bottom: 8px;
+      }
+
+      .product-content p {
+        color: var(--muted);
+        line-height: 1.8;
+        margin-bottom: 18px;
+        font-size: 0.95rem;
+      }
+
+      .price-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .price {
+        font-weight: 700;
+      }
+
+      .tag {
+        background: var(--soft);
+        padding: 8px 14px;
+        border-radius: 999px;
+        font-size: 0.8rem;
+      }
+
+      /* =========================
+       BANNER
+    ========================= */
+
+      .banner {
+        border-radius: 40px;
+        padding: 140px 70px;
+        color: white;
+        text-align: center;
+
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+          url("images/FestivEdit.png");
+
+        background-size: cover;
+        background-position: center;
+      }
+
+      .banner h2 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 5.5rem;
+        margin-bottom: 20px;
+      }
+
+      .banner p {
+        max-width: 760px;
+        margin: auto;
+        line-height: 1.9;
+        margin-bottom: 34px;
+      }
+
+      /* =========================
+       BRAND STORY
+    ========================= */
+
+      .story {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 70px;
+        align-items: center;
+      }
+
+      .story img {
+        height: 780px;
+        border-radius: 38px;
+      }
+
+      .story-content small {
+        color: var(--gold);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-weight: 600;
+      }
+
+      .story-content h2 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 4.8rem;
+        line-height: 1;
+        margin: 20px 0;
+      }
+
+      .story-content p {
+        color: var(--muted);
+        line-height: 1.9;
+        margin-bottom: 22px;
+      }
+
+      /* =========================
+       TRUST
+    ========================= */
+
+      .trust-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+
+      .trust-card {
+        background: white;
+        padding: 42px 30px;
+        border-radius: 28px;
+        text-align: center;
+      }
+
+      .trust-card i {
+        font-size: 2rem;
+        color: var(--gold);
+        margin-bottom: 20px;
+      }
+
+      .trust-card h3 {
+        margin-bottom: 10px;
+      }
+
+      .trust-card p {
+        color: var(--muted);
+        line-height: 1.7;
+        font-size: 0.95rem;
+      }
+
+      /* =========================
+       TESTIMONIALS
+    ========================= */
+
+      .testimonial-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+
+      .testimonial-card {
+        background: white;
+        border-radius: 28px;
+        padding: 34px;
+      }
+
+      .stars {
+        color: #d5a243;
+        margin-bottom: 18px;
+      }
+
+      .testimonial-card p {
+        color: var(--muted);
+        line-height: 1.9;
+        margin-bottom: 24px;
+      }
+
+      .user {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .user img {
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+      }
+
+      /* =========================
+       INSTAGRAM
+    ========================= */
+
+      .instagram-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+      }
+
+      .instagram-grid img {
+        height: 360px;
+        border-radius: 26px;
+      }
+
+      /* =========================
+       NEWSLETTER
+    ========================= */
+
+      .newsletter {
+        background: white;
+        border-radius: 40px;
+        padding: 100px;
+        text-align: center;
+      }
+
+      .newsletter h2 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 4.6rem;
+        margin-bottom: 16px;
+      }
+
+      .newsletter p {
+        color: var(--muted);
+        margin-bottom: 36px;
+      }
+
+      .newsletter-form {
+        display: flex;
+        justify-content: center;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .newsletter-form input {
+        width: 380px;
+        padding: 18px 22px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: #faf8f6;
+        font-size: 1rem;
+      }
+
+      /* =========================
+       FOOTER
+    ========================= */
+
+      footer {
+        padding: 90px 0 40px;
+      }
+
+      .footer {
+        border-top: 1px solid var(--border);
+        padding-top: 50px;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 40px;
+      }
+
+      .footer-logo h3 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 2.6rem;
+        margin-bottom: 14px;
+      }
+
+      .footer-logo p {
+        color: var(--muted);
+        max-width: 320px;
+        line-height: 1.8;
+      }
+
+      .footer-links {
+        display: flex;
+        gap: 70px;
+        flex-wrap: wrap;
+      }
+
+      .footer-links div {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .footer-links h4 {
+        margin-bottom: 10px;
+      }
+
+      .footer-links a {
+        color: var(--muted);
+      }
+
+      .copyright {
+        margin-top: 50px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      /* =========================
+       RESPONSIVE
+    ========================= */
+
+      @media (max-width: 1100px) {
+        .hero,
+        .story {
+          grid-template-columns: 1fr;
+        }
+
+        .collection-grid,
+        .product-grid,
+        .trust-grid,
+        .testimonial-grid,
+        .instagram-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .hero-content h1 {
+          font-size: 5rem;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .nav-links {
+          display: none;
+        }
+
+        .hero-content h1 {
+          font-size: 3.8rem;
+        }
+
+        .section-title h2,
+        .newsletter h2,
+        .banner h2,
+        .story-content h2 {
+          font-size: 3rem;
+        }
+
+        .collection-grid,
+        .product-grid,
+        .trust-grid,
+        .testimonial-grid,
+        .instagram-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .newsletter {
+          padding: 60px 24px;
+        }
+
+        .hero-image img,
+        .story img {
+          height: 620px;
+        }
+
+        .floating-box {
+          left: 20px;
+        }
+
+        .banner {
+          padding: 90px 24px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+
+    <nav>
+      <div class="container nav-wrapper">
+        <div class="logo">NOORA</div>
+
+        <div class="nav-links">
+          <a href="#">New Arrivals</a>
+          <a href="#">Wedding Wear</a>
+          <a href="#">Lehengas</a>
+          <a href="#">Sarees</a>
+          <a href="#">Luxury Pret</a>
+          <a href="#">Festive Edit</a>
+        </div>
+
+        <div class="nav-icons">
+          <div class="icon-btn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+
+          <div class="icon-btn">
+            <i class="fa-regular fa-user"></i>
+          </div>
+
+          <div class="icon-btn">
+            <i class="fa-regular fa-heart"></i>
+          </div>
+
+          <div class="icon-btn">
+            <i class="fa-solid fa-bag-shopping"></i>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="container hero">
+      <div class="hero-content">
+        <small>Luxury Indian Couture</small>
+
+        <h1>Timeless Indian Fashion With Modern Luxury</h1>
+
+        <p>
+          Discover premium lehengas, designer sarees, bridal couture, festive
+          edits, and luxury pret inspired by celebrity styling and modern Indian
+          elegance.
+        </p>
+
+        <div class="hero-buttons">
+          <button class="btn btn-dark">Explore Collection</button>
+
+          <button class="btn btn-light">Wedding Edit</button>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://assets.vogue.in/photos/64411b0713d0fd2111a35cf9/2:3/w_1920,c_limit/INDIAN-WEDIDNG-DRESSES-voguebus-story.jpg"
+          alt=""
+        />
+
+        <div class="floating-box">
+          <span>Exclusive Bridal Collection</span>
+
+          <h3>Royal Heritage 2026</h3>
+        </div>
+      </div>
+    </section>
+    Wedding Wear Luxury bridal couture
+
+    <!-- COLLECTIONS -->
+
+    <section class="container">
+      <div class="section-title">
+        <small>Featured Collections</small>
+
+        <h2>Curated Luxury Fashion</h2>
+
+        <p>
+          Inspired by Indian heritage, couture craftsmanship, celebrity fashion,
+          destination weddings, and premium Instagram aesthetics.
+        </p>
+      </div>
+
+      <div class="collection-grid">
+        <div class="collection-card">
+          <img
+            src="https://imgmediagumlet.lbb.in/media/2025/11/691c1e8e4d82847e7e9b831b_1763450510917.jpg"
+          />
+
+          <div class="collection-overlay">
+            <h3>Wedding Wear</h3>
+            <p>Luxury bridal couture</p>
+          </div>
+        </div>
+
+        <div class="collection-card">
+          <img
+            src="https://assets.vogue.in/photos/64411b0713d0fd2111a35cf9/2:3/w_1920,c_limit/INDIAN-WEDIDNG-DRESSES-voguebus-story.jpg"
+          />
+
+          <div class="collection-overlay">
+            <h3>Lehengas</h3>
+            <p>Royal handcrafted elegance</p>
+          </div>
+        </div>
+
+        <div class="collection-card">
+          <img
+            src="https://www.samyakk.com/blog/wp-content/uploads/2025/08/Alia-Bhatt-saree-looks.jpg"
+          />
+
+          <div class="collection-overlay">
+            <h3>Sarees</h3>
+            <p>Festive & timeless luxury</p>
+          </div>
+        </div>
+
+        <div class="collection-card">
+          <img
+            src="https://kapdavilla.com/images/product/sub_images/2024/10/sayuri-vasansi-gold-new-colors-5288-partywear-indo-western-dress-supplier-5-2024-10-09_15_21_53.jpeg"
+          />
+
+          <div class="collection-overlay">
+            <h3>Luxury Pret</h3>
+            <p>Modern Indo-western styles</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRENDING PRODUCTS -->
+
+    <section class="container">
+      <div class="section-title">
+        <small>Trending Products</small>
+
+        <h2>Most Loved Pieces</h2>
+      </div>
+
+      <div class="product-grid">
+        <div class="product-card">
+          <img
+            src="https://www.rimpleandharpreet.com/cdn/shop/products/117.jpg?v=1752750943"
+          />
+
+          <div class="product-content">
+            <h3>Ivory Bridal Lehenga</h3>
+
+            <p>Premium bridal couture with luxurious detailing.</p>
+
+            <div class="price-row">
+              <div class="price">₹34,999</div>
+              <div class="tag">Best Seller</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="https://www.devnaagri.com/cdn/shop/files/CelebWebsite2324.jpg?v=1751947194"
+          />
+
+          <div class="product-content">
+            <h3>Golden Festive Saree</h3>
+
+            <p>Elegant statement festive wear.</p>
+
+            <div class="price-row">
+              <div class="price">₹12,499</div>
+              <div class="tag">Trending</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="https://shopkynah.com/cdn/shop/files/SG-LC-1-6744.jpg?v=1746444327&width=1200"
+          />
+
+          <div class="product-content">
+            <h3>Pastel Wedding Edit</h3>
+
+            <p>Soft luxury aesthetics for modern brides.</p>
+
+            <div class="price-row">
+              <div class="price">₹21,999</div>
+              <div class="tag">Exclusive</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="https://www.labeldee.in/cdn/shop/files/Untitleddesign.png?v=1686736960&width=533"
+          />
+
+          <div class="product-content">
+            <h3>Luxury Pret Set</h3>
+
+            <p>Minimal celebrity-inspired silhouettes.</p>
+
+            <div class="price-row">
+              <div class="price">₹8,999</div>
+              <div class="tag">New Drop</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FESTIVE BANNER -->
+
+    <section class="container">
+      <div class="banner">
+        <h2>Festive Edit 2026</h2>
+
+        <p>
+          Discover luxurious festive wear crafted for Diwali, weddings,
+          receptions, sangeet nights, and elegant Indian celebrations.
+        </p>
+
+        <button class="btn btn-dark">Shop Festive Collection</button>
+      </div>
+    </section>
+
+    <!-- BRAND STORY -->
+
+    <section class="container">
+      <div class="story">
+        <img
+          src="https://img.freepik.com/premium-photo/female-fashion-designer-studio-working-sketches-designs-desk_625516-1522.jpg"
+        />
+
+        <div class="story-content">
+          <small>Our Story</small>
+
+          <h2>Heritage Crafted For The Modern Woman</h2>
+
+          <p>
+            NOORA blends timeless Indian artistry with contemporary luxury
+            fashion. Inspired by couture craftsmanship, celebrity styling, and
+            elevated bridal aesthetics.
+          </p>
+
+          <p>
+            Every collection celebrates elegance, femininity, and modern Indian
+            luxury.
+          </p>
+
+          <button class="btn btn-dark">Discover Brand Story</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST -->
+
+    <section class="container">
+      <div class="section-title">
+        <small>Luxury Experience</small>
+
+        <h2>Why Customers Love NOORA</h2>
+      </div>
+
+      <div class="trust-grid">
+        <div class="trust-card">
+          <i class="fa-solid fa-truck-fast"></i>
+
+          <h3>Free Shipping</h3>
+
+          <p>Pan India premium delivery experience.</p>
+        </div>
+
+        <div class="trust-card">
+          <i class="fa-solid fa-medal"></i>
+
+          <h3>Premium Quality</h3>
+
+          <p>Crafted using luxurious fabrics and detailing.</p>
+        </div>
+
+        <div class="trust-card">
+          <i class="fa-solid fa-rotate-left"></i>
+
+          <h3>Easy Returns</h3>
+
+          <p>Hassle-free returns and exchanges.</p>
+        </div>
+
+        <div class="trust-card">
+          <i class="fa-solid fa-headset"></i>
+
+          <h3>24×7 Support</h3>
+
+          <p>Dedicated styling and customer support.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+
+    <section class="container">
+      <div class="section-title">
+        <small>Testimonials</small>
+
+        <h2>What Our Customers Say</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+
+          <p>
+            “Absolutely breathtaking bridal collection. The quality and
+            craftsmanship felt truly luxurious.”
+          </p>
+
+          <div class="user">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" />
+
+            <div>
+              <h4>Priya Sharma</h4>
+              <span style="color: var(--muted); font-size: 0.9rem">
+                Mumbai
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+
+          <p>
+            “Perfect blend of Indian elegance and modern styling. Loved the
+            luxury packaging and premium feel.”
+          </p>
+
+          <div class="user">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" />
+
+            <div>
+              <h4>Ananya Kapoor</h4>
+              <span style="color: var(--muted); font-size: 0.9rem">
+                Delhi
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+
+          <p>
+            “One of the most aesthetic Indian fashion brands online. Everything
+            looked premium and elegant.”
+          </p>
+
+          <div class="user">
+            <img src="https://randomuser.me/api/portraits/women/32.jpg" />
+
+            <div>
+              <h4>Rhea Mehta</h4>
+              <span style="color: var(--muted); font-size: 0.9rem"> Pune </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+
+    <section class="container">
+      <div class="section-title">
+        <small>@NOORASTUDIO</small>
+
+        <h2>Instagram Fashion Edit</h2>
+
+        <p>Celebrity-inspired Indian luxury aesthetics.</p>
+      </div>
+
+      <div class="instagram-grid">
+        <img
+          src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200&auto=format&fit=crop"
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop"
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop"
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1200&auto=format&fit=crop"
+        />
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+
+    <section class="container">
+      <div class="newsletter">
+        <h2>Join The NOORA Circle</h2>
+
+        <p>
+          Get early access to bridal launches, festive edits, celebrity-inspired
+          collections, and WhatsApp exclusives.
+        </p>
+
+        <div class="newsletter-form">
+          <input type="email" placeholder="Enter your email" />
+
+          <button class="btn btn-dark">Subscribe</button>
+
+          <button class="btn btn-light">
+            <i class="fa-brands fa-whatsapp"></i>
+            Join WhatsApp
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="container">
+      <div class="footer">
+        <div class="footer-logo">
+          <h3>NOORA</h3>
+
+          <p>
+            Modern luxury Indian fashion inspired by timeless elegance,
+            weddings, heritage artistry, and premium contemporary aesthetics.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h4>Shop</h4>
+
+            <a href="#">Lehengas</a>
+            <a href="#">Sarees</a>
+            <a href="#">Wedding Wear</a>
+            <a href="#">Luxury Pret</a>
+          </div>
+
+          <div>
+            <h4>Company</h4>
+
+            <a href="#">About Us</a>
+            <a href="#">Our Story</a>
+            <a href="#">Careers</a>
+            <a href="#">Journal</a>
+          </div>
+
+          <div>
+            <h4>Support</h4>
+
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">Track Order</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        © 2026 NOORA Studio • Crafted For Modern Indian Luxury
+      </div>
+    </footer>
+  </body>
+</html>
